@@ -255,22 +255,23 @@ this’ll be worth the wait 🤍
 
           {/* NO BUTTON */}
           <button
-            onMouseEnter={moveButton}
-            style={
-              hoverCount === 0
-                ? {}
-                : {
-                    position: "absolute",
-                    top: `${5 + (hoverCount * 17) % 85}%`,
-                    left: `${5 + (hoverCount * 23) % 85}%`,
-                  }
-            }
-            className={`px-10 py-4 rounded-2xl bg-zinc-200 text-zinc-700 font-bold text-xl shadow-xl transition-all duration-300 ${
-              hoverCount === 0 ? "ml-4" : "absolute"
-            }`}
-          >
-            {"No" + "o".repeat(hoverCount)}
-          </button>
+  onMouseEnter={moveButton}
+  onTouchStart={moveButton}
+  style={
+    hoverCount === 0
+      ? {}
+      : {
+          position: "absolute",
+          top: `${5 + (hoverCount * 17) % 85}%`,
+          left: `${5 + (hoverCount * 23) % 85}%`,
+        }
+  }
+  className={`px-10 py-4 rounded-2xl bg-zinc-200 text-zinc-700 font-bold text-xl shadow-xl transition-all duration-300 ${
+    hoverCount === 0 ? "ml-4" : "absolute"
+  }`}
+>
+  {"No" + "o".repeat(hoverCount)}
+</button>
 
         </div>
 
